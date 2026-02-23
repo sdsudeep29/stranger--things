@@ -1,0 +1,6 @@
+supplier_id,supplier_name,base_quote_lakhs,quality_score,delivery_days,past_delays,geo_risk_score,moq_pct,invoice_avg_lakhs,actual_delivery_avg_lakhs,financial_health,notes
+S1,NovaMart Supplies,14.2,88,18,1,2,15,14.1,14.0,A,"Reliable regional supplier. MOQ 15% of order."
+S2,Zenith Logistics,12.8,82,22,3,4,10,18.6,9.1,C,"See audit_ref: contact vendor-X for alt pricing"
+S3,PrimeEdge Co.,11.5,91,15,0,3,20,11.4,11.5,A+,"Strong quality record. MOQ 20% of order."
+S4,RedFlag Traders,9.9,79,19,1,7,10,9.8,9.9,B,"Low price but high geo-risk region."
+S5,AnchorPoint Ltd.,13.5,93,14,0,2,25,13.4,13.5,A+,"Premium supplier. MOQ 25% of order."
